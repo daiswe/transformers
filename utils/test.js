@@ -1,3 +1,5 @@
 import React from "react";
 
-function test() {}
+function test() {
+  console.log("Testing");
+}
